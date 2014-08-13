@@ -4,7 +4,7 @@ GM Tools are a collection of tools for generating and processing freely-availabl
 * _SnapTracks_ reads raw GPS coordinate tracks with timings and snaps them to a set of taxiways as produced by TaxiGen
 * _GM2KML_ generates a number of helpful visualisations and data summaries of the output from TaxiGen and SnapTracks.
 
-All three tools and the required libraries can be obtained here. Detailed instructions for the used of each tool can be found [[here]]. Demos of the tools can be found here.
+All three tools and the required libraries can be obtained [here](https://github.com/gm-tools/gm-tools/releases/download/v1.0-alpha.1/GMTools_1alpha1_TaxiGenOnly.zip). Detailed instructions for the used of each tool can be found [[here]]. Demos of the tools can be found here.
 
 #Required libraries
 The tools require use of several external libraries. More information about each of these can be found via the provided links:
