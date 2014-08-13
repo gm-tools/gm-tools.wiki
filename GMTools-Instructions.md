@@ -1,0 +1,19 @@
+# Common
+All the tools are designed to run in the command line, and have been tested against Java 7 under both Windows 7 and Ubuntu. Download the zip and unpack to a local directory. You should have a directory "lib" containing the library jar files, "LICENSE" and "README.txt", and the three tools: TaxiGen.jar, SnapTracks.jar and GM2KML.jar. Instructions for each are below.
+
+# TaxiGen
+To execute:
+`java -jar TaxiGen.jar OSMInputFile GMOutputFile [options]`
+
+If you run TaxiGen.jar without any parameters, a reminder of this format will be displayed. OSMInputFile and GMOutputFile are required, all other parameters are optional and specified by -parametername=value.
+
+**OSMInputFile**: an xml file exported from [Open Street Map](htttp://www.openstreetmap.org) ([see here](http://wiki.openstreetmap.org/wiki/Export)). To generate this: in OSM, find the required airport, click "Export", and "Manually select a different area". Drag the box around the airport's perimeter, and click "Export" to save the data locally.
+
+**GMOutputFile**: the filename to write the taxiway data to. Formatting for this file can be found at [ASAP](http://www.asap.cs.nott.ac.uk/external/atr/benchmarks/gmFormatting.shtml).
+
+**-stands=filename.txt**: a filename containing details of stands to add to the OSM taxiways. More detail on the format for this can be found [[here]]
+**-angles=filename.txt** : a filename to write out angles between edges
+**-kml=filename.kml**: a filename to write out KML for the taxiways for use in Google Earth or similar
+**-spacing==n**: TaxiGen can divide long straight edges up into shorter segments. This specifies the number of metres between intermediate nodes on such edges (default=50); make negative to disable.
+**-minDistance=n**: when adding a node to a taxiway for a stand to attach to, if a node exists within this distance, attach to that instead (default=1)
+**-rw=y/n**: include runways in outputs? y/n (default = y)
