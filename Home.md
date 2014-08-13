@@ -1,5 +1,11 @@
 GM Tools are a collection of tools for generating and processing freely-available datasets for the airport Ground Movement problem. A paper describing the algorithms underlying these tools can be found here [DOI / preprint link]
 
+* _TaxiGen_ reads taxiway and runway information from OpenStreetMap data, can automatically add edges connecting stands to the existing taxiways, and writes out in the format used by the ASAP group [ground movement benchmarks](http://www.asap.cs.nott.ac.uk/external/atr/benchmarks/index.shtml)
+* _SnapTracks_ reads raw GPS coordinate tracks with timings and snaps them to a set of taxiways as produced by TaxiGen
+* _GM2KML_ generates a number of helpful visualisations and data summaries of the output from TaxiGen and SnapTracks.
+
+All three tools and the required libraries can be obtained here. Detailed instructions for the used of each tool can be found [[here]]. Demos of the tools can be found here.
+
 #Required libraries
 The tools require use of several external libraries. More information about each of these can be found via the provided links:
 * _JavaAPIForKML 2.2.0_ [Hompage](http://labs.micromata.de/projects/jak.html)
@@ -10,17 +16,5 @@ The tools require use of several external libraries. More information about each
 
 For simplicity, these have been bundled into a single zip archive available here. Licensing information for each library is included within this archive.
 
-#TaxiGen
-Download link here
-Link to detailed instructions
-Link to demo
-
-#SnapTracks
-Download link here
-Link to detailed instructions
-Link to demo
-
-#GM2KML
-Download link here
 Link to detailed instructions
 Link to demo
