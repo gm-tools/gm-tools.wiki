@@ -14,7 +14,4 @@ The tools require use of several external libraries. More information about each
 * _Osmosis 0.43.1_ (for OSM parsing) [Homepage](http://wiki.openstreetmap.org/wiki/Osmosis)
 * _JAXB 2.2.7_ [Homepage](https://jaxb.java.net/)
 
-For simplicity, these have been bundled into a single zip archive available here. Licensing information for each library is included within this archive.
-
-Link to detailed instructions
-Link to demo
+For simplicity, these have been bundled into a single zip archive with the GM Tools available above. Licensing information for each library is included within this archive.
