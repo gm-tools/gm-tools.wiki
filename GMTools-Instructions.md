@@ -12,8 +12,13 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 **GMOutputFile**: the filename to write the taxiway data to. Formatting for this file can be found at [ASAP](http://www.asap.cs.nott.ac.uk/external/atr/benchmarks/gmFormatting.shtml).
 
 **-stands=filename.txt**: a filename containing details of stands to add to the OSM taxiways. More detail on the format for this can be found [[here]]
+
 **-angles=filename.txt** : a filename to write out angles between edges
+
 **-kml=filename.kml**: a filename to write out KML for the taxiways for use in Google Earth or similar
+
 **-spacing==n**: TaxiGen can divide long straight edges up into shorter segments. This specifies the number of metres between intermediate nodes on such edges (default=50); make negative to disable.
+
 **-minDistance=n**: when adding a node to a taxiway for a stand to attach to, if a node exists within this distance, attach to that instead (default=1)
+
 **-rw=y/n**: include runways in outputs? y/n (default = y)
