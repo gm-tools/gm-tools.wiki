@@ -7,6 +7,7 @@ The tools require use of several external libraries. Download each of these firs
 * _JGraphT 0.8.3_ [Homepage](http://jgrapht.org/) - [Download JARs - in "lib" dir of zip](http://sourceforge.net/projects/jgrapht/files/JGraphT/Version%200.8.3/jgrapht-0.8.3.zip/download)
 * _Osmosis 0.43.1_ (for OSM parsing) [Homepage](http://wiki.openstreetmap.org/wiki/Osmosis) - [Download JARs - in "lib" dir of zip](http://bretth.dev.openstreetmap.org/osmosis-build/osmosis-latest.zip)
 * _JAXB 2.2.7_ [Homepage](https://jaxb.java.net/) - [Download JARs - in "lib" dir of zip](https://jaxb.java.net/2.2.7/jaxb-ri-2.2.7.zip)
+
 For simplicity, copy the the jar files from the archives above into a "lib" directory in the same location as the tools jars downloaded from below (where indicated these are in a "lib" directory in the zip archive).
 
 #TaxiGen
