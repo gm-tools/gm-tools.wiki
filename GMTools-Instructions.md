@@ -17,7 +17,7 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 
 **-kml=filename.kml**: a filename to write out KML for the taxiways for use in Google Earth or similar
 
-**-spacing==n**: TaxiGen can divide long straight edges up into shorter segments. This specifies the number of metres between intermediate nodes on such edges (default=50); make negative to disable.
+**-spacing=n**: TaxiGen can divide long straight edges up into shorter segments. This specifies the number of metres between intermediate nodes on such edges (default=50); make negative to disable.
 
 **-minDistance=n**: when adding a node to a taxiway for a stand to attach to, if a node exists within this distance, attach to that instead (default=1)
 
