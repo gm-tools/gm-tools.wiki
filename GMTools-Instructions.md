@@ -11,7 +11,7 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 
 **GMOutputFile**: the filename to write the taxiway data to. Formatting for this file can be found at [ASAP](http://www.asap.cs.nott.ac.uk/external/atr/benchmarks/gmFormatting.shtml).
 
-**-stands=filename.txt**: a filename containing details of stands to add to the OSM taxiways. More detail on the format for this can be found [[here]]
+**-stands=filename.txt**: a filename containing details of stands to add to the OSM taxiways. More detail on the format for this can be found [[here|Stand file format]]
 
 **-angles=filename.txt** : a filename to write out angles between edges
 
