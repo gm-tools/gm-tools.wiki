@@ -25,4 +25,6 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 
 #SnapTracks
 
-Takes raw flight tracks and snaps them to the taxiways specified in a ground movement files as output by TaxiGen [[here|Tracks file format]].
+Takes raw flight tracks and snaps them to the taxiways specified in a ground movement ("GM") files as output by TaxiGen [[here|Tracks file format]].
+
+The GM file needs to have lat and lon values for the nodes.
