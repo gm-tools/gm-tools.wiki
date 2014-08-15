@@ -22,3 +22,7 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 **-minDistance=n**: when adding a node to a taxiway for a stand to attach to, if a node exists within this distance, attach to that instead (default=1)
 
 **-rw=y/n**: include runways in outputs? y/n (default = y)
+
+#SnapTracks
+
+Takes raw flight tracks and snaps them to the taxiways specified in a ground movement files as output by TaxiGen [[here|Tracks file format]].
