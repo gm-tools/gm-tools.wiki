@@ -63,4 +63,8 @@ If you run SnapTracks.jar without any parameters, a reminder of this format will
 
 **-min=n** : minimum number of points in a track (after cleaning) near airport before we'll try snapping (default=10)
 
-**-clean_XXX=YYY** : any parameters that need passed to cleaning algorithm
+**-clean_m=0.8** : parameter for the cleaning stage: maximum fraction of points in a track that we'll try to fix (more than this and it will give up) (default=0.8)
+
+**-clean_M=15** : parameter for the cleaning stage: maximum number of points in a track that we'll try to fix (more than this and it will give up) (default=unlimited) (this performs n choose k iterations so over 30 is very slow - an hour or two to process the track, plus at least several GB of heap needed to store the intermediate results. From experience, 15 works quite well)
+
+**-clean_d=n** : parameter for the cleaning stage: maximum distance from airport in km (default is 10)
