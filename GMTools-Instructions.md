@@ -33,31 +33,34 @@ To execute:
 
 If you run SnapTracks.jar without any parameters, a reminder of this format will be displayed. GMInputFile,OutputFilePrefix,AirportID, at least one TrackFile, -alat and -alon are required, all other parameters are optional and specified by -parametername=value.
 
-** GMInputFile : The GM file specifying the taxiway graph as output by TaxiGen. Must contain node and edge sections, and the nodes must have lat/lon coordinates as well as x/y.
+**GMInputFile** : The GM file specifying the taxiway graph as output by TaxiGen. Must contain node and edge sections, and the nodes must have lat/lon coordinates as well as x/y.
 
-** OutputFilePrefix : SnapTracks generates several output files, this is used as the base name for all of them.
+**OutputFilePrefix** : SnapTracks generates several output files, this is used as the base name for all of them.
 
-** AirportID : The three letter IATA code for the airport. Used to determine inbound/outbound/other nature of flights.
+**AirportID** : The three letter IATA code for the airport. Used to determine inbound/outbound/other nature of flights.
 
-** TrackFileN : A tab-delimited text file specifying the raw aircraft movement coordinates to be snapped to the taxiways. The format is specified [[here|Tracks file format]].
+**TrackFileN** : A tab-delimited text file specifying the raw aircraft movement coordinates to be snapped to the taxiways. The format is specified [[here|Tracks file format]].
 
-** -alat=x : latitude of airport, so distant points can be filtered out (required)
+**-alat=x** : latitude of airport, so distant points can be filtered out (required)
 
-** -alon=y : longitude of airport, so distant points can be filtered out (required)
+**-alon=y** : longitude of airport, so distant points can be filtered out (required)
 
-** -start=n : start at flight number n (default=0)
+**-start=n** : start at flight number n (default=0)
 
-** -end=n : end at flight number n (default=no limit)
+**-end=n** : end at flight number n (default=no limit)
 
-** -noclean : disable cleaning of tracks (default is enabled)
+**-noclean** : disable cleaning of tracks (default is enabled)
 
-** -snapped : tracks are already snapped (format of file is different) (default=false)
+**-snapped** : tracks are already snapped (format of file is different) (default=false)
 
-** -threads=4 : number of threads to use (default is whatever is returned by JVM for `Runtime.getRuntime().availableProcessors())`
+**-threads=4** : number of threads to use (default is whatever is returned by JVM for `Runtime.getRuntime().availableProcessors())`
 
-	 *    -step=10 : step width in metres (default=10)
-	 *    -steps=50 : number of steps out (default=50)
-	 *    -b=1800 : if there is a gap of more than this in metres between points, split into two separate tracks (<0 to disable) (default=1800)
-	 *    -min=n : minimum number of points in a track (after cleaning) near airport before we'll try snapping (default=10)
-	 *    -clean_XXX=YYY : any parameters that need passed to cleaning algorithm
-The GM file needs to have lat and lon values for the nodes.
+**-step=10** : step width in metres (default=10)
+
+**-steps=50** : number of steps out (default=50)
+
+**-b=1800** : if there is a gap of more than this in metres between points, split into two separate tracks (<0 to disable) (default=1800)
+
+**-min=n** : minimum number of points in a track (after cleaning) near airport before we'll try snapping (default=10)
+
+**-clean_XXX=YYY** : any parameters that need passed to cleaning algorithm
