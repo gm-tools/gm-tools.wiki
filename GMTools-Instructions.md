@@ -24,7 +24,21 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 **-rw=y/n**: include runways in outputs? y/n (default = y)
 
 #SnapTracks
-
 Takes raw flight tracks and snaps them to the taxiways specified in a ground movement ("GM") files as output by TaxiGen [[here|Tracks file format]].
 
+To execute:
+`SnapTracks inputGMfile prefixForOutputFiles airportID flightTrackFile1;flightTrackFile2;flightTrackFile3 [options]`
+	 *  Options:
+	 *    -alat=x : lat of airport, so distant points can be filtered out (required)
+	 *    -alon=y : lon of airport, so distant points can be filtered out (required)
+	 *    -start=n : start at flight number n (default=0)
+	 *    -end=n : end at flight number n (default=no limit)
+	 *    -noclean : disable cleaning of tracks (default is enabled)
+	 *    -snapped : tracks are already snapped (format of file is different) (default=false)
+	 *    -threads=4 : number of threads to use (default is whatever is returned by JVM for Runtime.getRuntime().availableProcessors())
+	 *    -step=10 : step width in metres (default=10)
+	 *    -steps=50 : number of steps out (default=50)
+	 *    -b=1800 : if there is a gap of more than this in metres between points, split into two separate tracks (<0 to disable) (default=1800)
+	 *    -min=n : minimum number of points in a track (after cleaning) near airport before we'll try snapping (default=10)
+	 *    -clean_XXX=YYY : any parameters that need passed to cleaning algorithm
 The GM file needs to have lat and lon values for the nodes.
