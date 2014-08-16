@@ -2,6 +2,8 @@
 All the tools are designed to run in the command line, and have been tested against Java 7 under both Windows 7 and Ubuntu. Download the zip and unpack to a local directory. You should have a directory "lib" containing the library jar files, "LICENSE" and "README.txt", and the three tools: TaxiGen.jar, SnapTracks.jar and GM2KML.jar. Instructions for each are below.
 
 # TaxiGen
+Takes OSM data, combines with user-specified stand coordinates, and outputs a file representing the graph of taxiways in a standard format.
+
 To execute:
 `java -jar TaxiGen.jar OSMInputFile GMOutputFile [options]`
 
@@ -24,18 +26,35 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 **-rw=y/n**: include runways in outputs? y/n (default = y)
 
 #SnapTracks
-Takes raw flight tracks and snaps them to the taxiways specified in a ground movement ("GM") files as output by TaxiGen [[here|Tracks file format]].
+Takes raw flight tracks and snaps them to the taxiways specified in a ground movement ("GM") files as output by TaxiGen.
 
 To execute:
-`SnapTracks inputGMfile prefixForOutputFiles airportID flightTrackFile1;flightTrackFile2;flightTrackFile3 [options]`
-	 *  Options:
-	 *    -alat=x : lat of airport, so distant points can be filtered out (required)
-	 *    -alon=y : lon of airport, so distant points can be filtered out (required)
-	 *    -start=n : start at flight number n (default=0)
-	 *    -end=n : end at flight number n (default=no limit)
-	 *    -noclean : disable cleaning of tracks (default is enabled)
-	 *    -snapped : tracks are already snapped (format of file is different) (default=false)
-	 *    -threads=4 : number of threads to use (default is whatever is returned by JVM for Runtime.getRuntime().availableProcessors())
+`java -jar SnapTracks.jar GMInputFile OutputFilePrefix AirportID TrackFile1;TrackFile2;TrackFile3... [options]`
+
+If you run SnapTracks.jar without any parameters, a reminder of this format will be displayed. GMInputFile,OutputFilePrefix,AirportID, at least one TrackFile, -alat and -alon are required, all other parameters are optional and specified by -parametername=value.
+
+** GMInputFile : The GM file specifying the taxiway graph as output by TaxiGen. Must contain node and edge sections, and the nodes must have lat/lon coordinates as well as x/y.
+
+** OutputFilePrefix : SnapTracks generates several output files, this is used as the base name for all of them.
+
+** AirportID : The three letter IATA code for the airport. Used to determine inbound/outbound/other nature of flights.
+
+** TrackFileN : A tab-delimited text file specifying the raw aircraft movement coordinates to be snapped to the taxiways. The format is specified [[here|Tracks file format]].
+
+** -alat=x : latitude of airport, so distant points can be filtered out (required)
+
+** -alon=y : longitude of airport, so distant points can be filtered out (required)
+
+** -start=n : start at flight number n (default=0)
+
+** -end=n : end at flight number n (default=no limit)
+
+** -noclean : disable cleaning of tracks (default is enabled)
+
+** -snapped : tracks are already snapped (format of file is different) (default=false)
+
+** -threads=4 : number of threads to use (default is whatever is returned by JVM for `Runtime.getRuntime().availableProcessors())`
+
 	 *    -step=10 : step width in metres (default=10)
 	 *    -steps=50 : number of steps out (default=50)
 	 *    -b=1800 : if there is a gap of more than this in metres between points, split into two separate tracks (<0 to disable) (default=1800)
