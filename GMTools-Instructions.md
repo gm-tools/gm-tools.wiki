@@ -55,13 +55,13 @@ If you run SnapTracks.jar without any parameters, a reminder of this format will
 
 **-threads=4** : number of threads to use (default is whatever is returned by JVM for `Runtime.getRuntime().availableProcessors())`
 
-**-step=10** : step width in metres (default=10)
+**-step=10** : for [[transpositions]] - step width in metres (default=10)
 
-**-steps=50** : number of steps out (default=50)
+**-steps=50** : for [[transpositions]] - number of steps out (default=50)
 
-**-b=1800** : if there is a gap of more than this in metres between points, split into two separate tracks (<0 to disable) (default=1800)
+**-b=1800** : if there is a gap of more than this in metres between points in the raw track, split into two separate tracks (<0 to disable) (default=1800)
 
-**-min=n** : minimum number of points in a track (after cleaning) near airport before we'll try snapping (default=10)
+**-min=n** : minimum number of points in a track (after cleaning) near airport before snapping will be attempted - if less than this, the track will be discarded (default=10)
 
 **-clean_m=0.8** : parameter for the cleaning stage: maximum fraction of points in a track that we'll try to fix (more than this and it will give up) (default=0.8)
 
