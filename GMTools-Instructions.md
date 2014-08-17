@@ -49,9 +49,9 @@ If you run SnapTracks.jar without any parameters, a reminder of this format will
 
 **-end=n** : end at flight number n (default=no limit)
 
-**-noclean** : disable cleaning of tracks (default is enabled)
+**-noclean** : disable [[cleaning]] of tracks (default is enabled)
 
-**-snapped** : tracks are already snapped (format of file is different) (default=false)
+**-snapped** : tracks are already snapped (the snapped coordinates are output to a text file as part of the snapping process: reusing these considerably speeds up the process if it needs rerun for some reason) (default=false)
 
 **-threads=4** : number of threads to use (default is whatever is returned by JVM for `Runtime.getRuntime().availableProcessors())`
 
