@@ -1,0 +1,1 @@
+Prior to snapping the coordinates, the raw track is cleaned. This means removing outlying or extreme coordinates that are likely to be erroneous. Any points that cause the track to exceed predefined limits for speed while turning through a given angle are removed.
