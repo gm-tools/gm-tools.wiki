@@ -5,11 +5,11 @@ More common than either of the above scenarios is that the taxiways will be mapp
 The stand file will specify any stands that are not present in OSM. It is a tab-delimited text file; the first line is a header to identify the columns, which can be in any order. An example is below:
 
 	Stand	Lat	Lon	Terminal	Taxiway	Attachment
-	11	532132.23N 0021627.49W	T1	JE
-	12	532129.34N 0021629.45W	T1	D	N25255920
-	60L	53.35885 -2.27995	WA	D	N25255918
-	60	53.35897 -2.28007	WA	D
-	64	532139.61N 0021653.12W	WA	D	TS-D-S-64R
+	11	532132.23N	0021627.49W	T1	JE
+	12	532129.34N	0021629.45W	T1	D	N25255920
+	60L	53.35885	-2.27995	WA	D	N25255918
+	60	53.35897	-2.28007	WA	D
+	64	532139.61N	0021653.12W	WA	D	TS-D-S-64R
 	70L
 
 The "stand" column is the only mandatory column if specifying a name for a stand which is present in OSM but is labelled as a taxiway rather than a stand (70L in the example above).
