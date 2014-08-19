@@ -6,6 +6,8 @@ GM Tools are a collection of tools for generating and processing freely-availabl
 
 All three tools and the required libraries can be obtained [here](https://github.com/gm-tools/gm-tools/releases/download/v1.0-alpha.2/1alpha2.zip). Detailed instructions for the used of each tool can be found [[here|GMTools Instructions]]. Demos of the tools can be found here.
 
+Some example benchmarks generated using this code can also be found [here](https://github.com/gm-tools/gm-tools/tree/master/benchmarks).
+
 #Required libraries
 The tools require use of several external libraries. More information about each of these can be found via the provided links:
 * _JavaAPIForKML 2.2.0_ [Hompage](http://labs.micromata.de/projects/jak.html)
