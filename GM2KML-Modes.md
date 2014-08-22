@@ -6,7 +6,7 @@ Modes:
 
 **ALL_MOVEMENTS_BINNED** : output all flight tracks, in bins as specified
 
-**STAND_PATHS** : output paths used by aircraft to reach stands
+**STAND_PATHS** : output paths used by aircraft to reach stands![Stand Paths (note two alternative tracks to reach the stand, with an edge used for turning during push back)](https://dl.dropboxusercontent.com/u/18361224/Airport_GM_Tools_Wiki/GM2KML_StandPaths.jpg)
 
 **STAND_PATHS_BINNED** : output paths used by aircraft to reach stands in bins as specified
 
