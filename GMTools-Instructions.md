@@ -1,7 +1,7 @@
 # Common
 All the tools are designed to run in the command line, and have been tested against Java 7 under both Windows 7 and Ubuntu. Download the zip and unpack to a local directory. You should have a directory "lib" containing the library jar files, "LICENSE" and "README.txt", and the three tools: TaxiGen.jar, SnapTracks.jar and GM2KML.jar. Instructions for each are below.
 
-For analysis and debugging purposes, each tool outputs a KML file for viewing in (Google Earth<sup>TM</sup>)[http://earth.google.com] and similar applications. By default (and in the illustrations here) a white background is added to simplify viewing, but this can be disabled within Google Earth.
+For analysis and debugging purposes, each tool outputs a KML file for viewing in [Google Earth<sup>TM</sup>](http://earth.google.com) and similar applications. By default (and in the illustrations here) a white background is added to simplify viewing, but this can be disabled within Google Earth.
 
 # TaxiGen
 Takes OSM data, combines with user-specified stand coordinates, and outputs a file representing the graph of taxiways in a standard format.
