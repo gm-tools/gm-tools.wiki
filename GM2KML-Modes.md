@@ -1,7 +1,7 @@
-Modes:
+(all images below have captions in their "alt" text - hover mouse over them to view)
 
 **STATIC** : output taxiways,stands and runways only 
-![Static: taxiways are red, stands blue and runways green. Nodes have the ID from the GM file, as well as stand or runway name if applicable.](https://www.dropbox.com/s/d8ju78km0pego90/GM2KML_Taxiways.jpg)
+![Static: taxiways are red, stands blue and runways green. Nodes have the ID from the GM file, as well as stand or runway name if applicable.](https://dl.dropboxusercontent.com/u/18361224/Airport_GM_Tools_Wiki/GM2KML_Taxiways.jpg)
 
 **ALL_MOVEMENTS** : output all flight tracks
 
