@@ -70,4 +70,45 @@ If you run SnapTracks.jar without any parameters, a reminder of this format will
 **-clean_d=n** : parameter for the cleaning stage: maximum distance from airport in km (default is 10)
 
 #GM2KML
-Takes output from TaxiGen and SnapTracks, performs aggregation as necessary, and outputs visualisations in KML, suitable for viewing in Google Earth<sup>TM</sup>.
+Takes output from TaxiGen and SnapTracks, performs aggregation as necessary, and outputs visualisations in KML, suitable for viewing in Google Earth<sup>TM</sup>. Depending on the mode, movements specified in the supplied inputGMFile can be grouped into "time bins": this allows an aggregation of movements taking place at the same time of day over the whole period.
+
+To execute:
+`java -jar GM2KML.jar inputGMFile [options]`
+
+If you run GM2KML.jar without any parameters, a reminder of this format will be displayed. inputGMFile is required, all other parameters are optional and specified by -parametername=value.
+
+**inputGMFile** : GM definition file as output by TaxiGen or SnapTracks. This must contain lat/lon coordinates on nodes for the rendering to work.
+
+**-o=filename** kml output filename (default=gm2kmlOutput.kml)
+
+**-m=mode** : one of STATIC, ALL_MOVEMENTS, ALL_MOVEMENTS_BINNED, STAND_PATHS, STAND_PATHS_BINNED, VISITS_PER_STAND, MOVEMENTS_PER_EDGE, AVERAGE_SPEED_PER_EDGE, AVERAGE_SPEED_PER_EDGE_BINNED (more ) (default=STATIC)
+
+**-d=filename** : specifies filename to write details of the processed movements to
+
+**-t=filename** : specifies filename to read edge times from (required for speed related modes)
+
+**-bins=30,120,180** : overrides binterval; specifies time bins for the "binned" modes. Comma-separated, number of minutes from midnight for the start of each bin (one is automatically added from midnight to the first specified one). Example defines bins for 0000-0030,0030-0200,0200-0230 and 0230-0000 
+
+**-bweekend=y/n** : separate time bins will be created for weekends and weekdays (default=n)
+
+**-binterval=480** : generate time bins of the specified length in minutes (example here will make bins for 0000-0800,0800-1600,1600-0000) (default=180 / 3hours)
+
+**-iso=n** : for speed related modes, ignore speeds over the specified value in m/s (used to erroneous values caused by noise in the data) (default is no limit, but 40m/s is suggested)
+
+Modes:
+
+**STATIC** : output taxiways,stands and runways only 
+
+**ALL_MOVEMENTS** : output all flight tracks
+
+**ALL_MOVEMENTS_BINNED** : output all flight tracks, in bins as specified
+
+**STAND_PATHS** : output paths used by aircraft to reach stands
+
+**STAND_PATHS_BINNED** : output paths used by aircraft to reach stands in bins as specified
+
+**VISITS_PER_STAND** : show number of movements at each stand with various sizes of icon
+
+**AVERAGE_SPEED_PER_EDGE** : use colour to show the average taxi speed on edges (red=slow, white=fast, scaled to range of speeds in data)
+
+**AVERAGE_SPEED_PER_EDGE_BINNED** : 
