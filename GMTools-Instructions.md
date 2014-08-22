@@ -124,4 +124,4 @@ Modes:
 
 **AVERAGE_SPEED_PER_EDGE** : use colour to show the average taxi speed on edges (red=slow, white=fast, scaled to range of speeds in data)
 
-**AVERAGE_SPEED_PER_EDGE_BINNED** : 
+**AVERAGE_SPEED_PER_EDGE_BINNED** : average speeds on edges during the times specified by the time bins
