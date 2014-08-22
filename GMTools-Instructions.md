@@ -27,6 +27,12 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 
 **-rw=y/n**: include runways in outputs? y/n (default = y)
 
+As an example, included in the "examples" directory bundled with the tools is an extract from OpenStreetMap for Manchester Airport. Run:
+
+    java -jar TaxiGen.jar MAN_OSMStands-with23LStartAsTaxiways.osm MAN_OSM_GM_Test.txt -stands=MANStands_osm.txt -kml=MAN_OSM_Test.kml -angles=MAN_OSM_Angles_Test.txt
+
+to generate GM, Angles and KML files with "_Test" suffixes which should match those included in the bundle.
+
 #SnapTracks
 Takes raw flight tracks and snaps them to the taxiways specified in a ground movement ("GM") files as output by TaxiGen.
 
