@@ -35,7 +35,7 @@ If you run SnapTracks.jar without any parameters, a reminder of this format will
 
 **GMInputFile** : The GM file specifying the taxiway graph as output by TaxiGen. Must contain node and edge sections, and the nodes must have lat/lon coordinates as well as x/y.
 
-**OutputFilePrefix** : SnapTracks generates several output files, this is used as the base name for all of them.
+**OutputFilePrefix** : SnapTracks generates several output files (detailed below), this is used as the base name for all of them.
 
 **AirportID** : The three letter IATA code for the airport. Used to determine inbound/outbound/other nature of flights.
 
@@ -69,6 +69,19 @@ If you run SnapTracks.jar without any parameters, a reminder of this format will
 
 **-clean_d=n** : parameter for the cleaning stage: maximum distance from airport in km (default is 10)
 
+_Files written out_
+SnapTracks writes out several files:
+
+**Prefix_withFlights.txt** : The [GM format](http://www.asap.cs.nott.ac.uk/external/atr/benchmarks/gmFormatting.shtml) file, containing the taxiways specified in GMInputFile, plus routes and timings for the snapped aircraft movements
+
+**Prefix_EdgeTaxiTimes.txt** : A tab-delimited text file specifying the travel times for individual edges for each aircraft
+
+**Prefix_EdgeTimeDetails.txt** : A tab-delimited text file specifying more detail on the times for each edge
+
+**Prefix_SnappedTracks.txt** : The flight tracks from the combined TrackFiles, with the coordinated updated to lie on the edge that they were snapped to
+
+**Prefix_Snapped.kml** : A KML file showing the taxiways, the raw flight tracks, the displaced tracks if applicable, and the snapped route for each aircraft that was successfully snapped
+
 #GM2KML
 Takes output from TaxiGen and SnapTracks, performs aggregation as necessary, and outputs visualisations in KML, suitable for viewing in Google Earth<sup>TM</sup>. Depending on the mode, movements specified in the supplied inputGMFile can be grouped into "time bins": this allows an aggregation of movements taking place at the same time of day over the whole period.
 
@@ -81,11 +94,11 @@ If you run GM2KML.jar without any parameters, a reminder of this format will be 
 
 **-o=filename** kml output filename (default=gm2kmlOutput.kml)
 
-**-m=mode** : one of STATIC, ALL_MOVEMENTS, ALL_MOVEMENTS_BINNED, STAND_PATHS, STAND_PATHS_BINNED, VISITS_PER_STAND, MOVEMENTS_PER_EDGE, AVERAGE_SPEED_PER_EDGE, AVERAGE_SPEED_PER_EDGE_BINNED (more ) (default=STATIC)
+**-m=mode** : one of STATIC, ALL_MOVEMENTS, ALL_MOVEMENTS_BINNED, STAND_PATHS, STAND_PATHS_BINNED, VISITS_PER_STAND, MOVEMENTS_PER_EDGE, AVERAGE_SPEED_PER_EDGE, AVERAGE_SPEED_PER_EDGE_BINNED (details on the modes are further below) (default=STATIC)
 
-**-d=filename** : specifies filename to write details of the processed movements to
+**-d=filename** : specifies filename into which to write details of the processed movements
 
-**-t=filename** : specifies filename to read edge times from (required for speed related modes)
+**-t=filename** : specifies filename from which to read edge times, the "_EdgeTaxiTimes.txt" as output by  SnapTracks (required for speed related modes)
 
 **-bins=30,120,180** : overrides binterval; specifies time bins for the "binned" modes. Comma-separated, number of minutes from midnight for the start of each bin (one is automatically added from midnight to the first specified one). Example defines bins for 0000-0030,0030-0200,0200-0230 and 0230-0000 
 
