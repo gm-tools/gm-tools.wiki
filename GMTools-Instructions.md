@@ -94,7 +94,7 @@ If you run GM2KML.jar without any parameters, a reminder of this format will be 
 
 **-o=filename** kml output filename (default=gm2kmlOutput.kml)
 
-**-m=mode** : one of STATIC, ALL_MOVEMENTS, ALL_MOVEMENTS_BINNED, STAND_PATHS, STAND_PATHS_BINNED, VISITS_PER_STAND, MOVEMENTS_PER_EDGE, AVERAGE_SPEED_PER_EDGE, AVERAGE_SPEED_PER_EDGE_BINNED (details on the modes are further below) (default=STATIC)
+**-m=mode** : one of STATIC, ALL_MOVEMENTS, ALL_MOVEMENTS_BINNED, STAND_PATHS, STAND_PATHS_BINNED, VISITS_PER_STAND, MOVEMENTS_PER_EDGE, AVERAGE_SPEED_PER_EDGE, AVERAGE_SPEED_PER_EDGE_BINNED (details on the modes are [[here|GM2KML Modes]]) (default=STATIC)
 
 **-d=filename** : specifies filename into which to write details of the processed movements
 
@@ -107,21 +107,3 @@ If you run GM2KML.jar without any parameters, a reminder of this format will be 
 **-binterval=480** : generate time bins of the specified length in minutes (example here will make bins for 0000-0800,0800-1600,1600-0000) (default=180 / 3hours)
 
 **-iso=n** : for speed related modes, ignore speeds over the specified value in m/s (used to erroneous values caused by noise in the data) (default is no limit, but 40m/s is suggested)
-
-Modes:
-
-**STATIC** : output taxiways,stands and runways only 
-
-**ALL_MOVEMENTS** : output all flight tracks
-
-**ALL_MOVEMENTS_BINNED** : output all flight tracks, in bins as specified
-
-**STAND_PATHS** : output paths used by aircraft to reach stands
-
-**STAND_PATHS_BINNED** : output paths used by aircraft to reach stands in bins as specified
-
-**VISITS_PER_STAND** : show number of movements at each stand with various sizes of icon
-
-**AVERAGE_SPEED_PER_EDGE** : use colour to show the average taxi speed on edges (red=slow, white=fast, scaled to range of speeds in data)
-
-**AVERAGE_SPEED_PER_EDGE_BINNED** : average speeds on edges during the times specified by the time bins
