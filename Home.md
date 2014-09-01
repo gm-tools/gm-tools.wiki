@@ -12,7 +12,7 @@ A full paper describing the algorithms underlying these tools is in preparation:
 
 Some example benchmarks generated using this code can also be found [here](https://github.com/gm-tools/gm-tools/tree/master/benchmarks).
 
-#Required libraries
+##Required libraries
 The tools require use of several external libraries. More information about each of these can be found via the provided links:
 * _JavaAPIForKML 2.2.0_ [Hompage](http://labs.micromata.de/projects/jak.html)
 * _JCoord 1.0_ [Homepage](http://www.jstott.me.uk/jcoord/)
