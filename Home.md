@@ -7,9 +7,10 @@ GM Tools are a collection of tools for generating and processing freely-availabl
 ## Downloading the tools
 All three tools and the required libraries can be obtained [here](https://github.com/gm-tools/gm-tools/releases/download/v1.0-alpha.3/GMTools_1alpha3.zip). Detailed instructions for the used of each tool can be found [[here|GMTools Instructions]].
 
-## Citations
+## Citing the tools in your work
 A full paper describing the algorithms underlying these tools is in preparation: meanwhile, an overview can be found in a presentation delivered at the [PATAT 2014 conference](http://www.patatconference.org/patat2014). Available are the [extended abstract](http://www.cs.stir.ac.uk/~sbr/files/Brownlee_patat2014.pdf) and [slides](http://www.cs.stir.ac.uk/~sbr/files/Brownlee_patat2014_presentation.pdf). Please cite as A.E.I. Brownlee, J.A.D. Atkin, J.R. Woodward, U. Benlic, E.K. Burke. _Airport Ground Movement: Real World Data Sets and Approaches to Handling Uncertainty_. In: Proceedings of the 10th International Conference on Practice and Theory of Automated Timetabling (PATAT 2014) (to appear), 2014. For more information, please contact [Sandy Brownlee](http://www.cs.stir.ac.uk/~sbr).
 
+## Examples
 Some example benchmarks generated using this code can also be found [here](https://github.com/gm-tools/gm-tools/tree/master/benchmarks).
 
 ##Required libraries
