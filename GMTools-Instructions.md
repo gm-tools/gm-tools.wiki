@@ -27,6 +27,8 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 
 **-rw=y/n**: include runways in outputs? y/n (default = y)
 
+**-conn=y/n**: run a connectivity check on the taxiway graph before writing out the GM file. If it is found that the graph is disconnected, then DebugConnectivity.kml will be written out. The disconnected subgraphs are shown as separate groups of nodes, and each is numbered. TaxiGen will ask for your choice of subgraph to keep (or gives the option to quit if the OSM raw data needs fixed). Some airports in OSM have the perimeter of runways marked as runways, disconnected from the taxiway network, or stands that have not been connected properly to the taxiways. This option will pick up on these kinds of issue. (default = y)
+
 As an example, included in the "examples" directory bundled with the tools is an extract from OpenStreetMap for Manchester Airport. Run:
 
     java -jar TaxiGen.jar MAN_OSMStands-with23LStartAsTaxiways.osm MAN_OSM_GM_Test.txt -stands=MANStands_osm.txt -kml=MAN_OSM_Test.kml -angles=MAN_OSM_Angles_Test.txt
