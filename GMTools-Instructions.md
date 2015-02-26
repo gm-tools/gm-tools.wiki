@@ -19,7 +19,7 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 
 **-angles=filename.txt** : a filename to write out angles between edges
 
-**-kml=filename.kml**: a filename to write out KML for the taxiways for use in Google Earth or similar
+**-kml=filename.kml**: a filename to write out KML for the taxiways for use in Google Earth or similar. This is useful for debugging the conversion process: nodes are labelled with their ID in the output, type, and OpenStreetMap ID (unless they are intermediate nodes added by TaxiGen). Stand nodes are coloured blue, other nodes are coloured yellow/orange. Edges are labelled with their ID in the  output, type, internal/OSM IDs for the nodes at either end, and bearing in degrees.
 
 **-spacing=n**: TaxiGen can divide long straight edges up into shorter segments. This specifies the number of metres between intermediate nodes on such edges (default=50); make negative to disable.
 
