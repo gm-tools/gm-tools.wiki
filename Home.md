@@ -5,7 +5,7 @@ GM Tools are a collection of tools for generating and processing freely-availabl
 * _GM2KML_ generates a number of helpful visualisations and data summaries of the output from TaxiGen and SnapTracks.
 
 ## Downloading the tools
-All three tools and the required libraries can be obtained [here](https://github.com/gm-tools/gm-tools/releases/download/v1.0-beta2/1beta2.zip). Detailed instructions for the use of each tool can be found [[here|GMTools Instructions]].
+All three tools and the required libraries can be obtained [here](https://github.com/gm-tools/gm-tools/releases/download/v1.0-beta2/1beta3.zip). Detailed instructions for the use of each tool can be found [[here|GMTools Instructions]].
 
 ## Citing the tools in your work
 A full paper describing the algorithms underlying these tools is in preparation: meanwhile, an overview can be found in a presentation delivered at the [PATAT 2014 conference](http://www.patatconference.org/patat2014). Available are the [extended abstract](http://www.cs.stir.ac.uk/~sbr/files/Brownlee_patat2014.pdf) and [slides](http://www.cs.stir.ac.uk/~sbr/files/Brownlee_patat2014_presentation.pdf). Please cite as A.E.I. Brownlee, J.A.D. Atkin, J.R. Woodward, U. Benlic, E.K. Burke. (2014) _Airport Ground Movement: Real World Data Sets and Approaches to Handling Uncertainty_. In: Proceedings of the 10th International Conference on Practice and Theory of Automated Timetabling (PATAT 2014) pp. 462-464. For more information, please contact [Sandy Brownlee](http://www.cs.stir.ac.uk/~sbr).
