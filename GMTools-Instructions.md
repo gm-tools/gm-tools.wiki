@@ -27,7 +27,9 @@ If you run TaxiGen.jar without any parameters, a reminder of this format will be
 
 **-rw=y/n**: include runways in outputs? y/n (default = y)
 
-**-gn=y/n : add OSM gate nodes as stands, either connecting to the nearest taxiway, or the one specified in the "stands" text file
+**-nearest=y/n : if no 'nearest taxiway' is specified for a stand, add it to the nearest taxiway (default = n)
+
+**-gn=y/n : add OSM gate nodes as stands, either connecting to the nearest taxiway, or the one specified in the "stands" text file (default = n)
 
 **-conn=y/n**: run a connectivity check on the taxiway graph before writing out the GM file. If it is found that the graph is disconnected, then DebugConnectivity.kml will be written out. The disconnected subgraphs are shown as separate groups of nodes, and each is numbered. TaxiGen will ask for your choice of subgraph to keep (or gives the option to quit if the OSM raw data needs fixed). Some airports in OSM have the perimeter of runways marked as runways, disconnected from the taxiway network, or stands that have not been connected properly to the taxiways. This option will pick up on these kinds of issue. (default = y)
 
