@@ -24,6 +24,6 @@ If specifying stands that are not present at all in OSM, the "Lat", "Lon" and "T
 
 **Terminal** specifies the terminal that a stand is associated with. For information purposes only currently.
 
-**Taxiway** specifies the taxiway that the stand is attached to. This must precisely match the "ref" associated with the taxiway in OSM.
+**Taxiways** specifies the taxiway that the stand is attached to. This must precisely match the "ref" associated with the taxiway in OSM.
 
 **Attachment** is the ID of a node on the taxiway graph that the stand should be attached to. This can either be an OSM node ID (prefixed with N - examples are 12 and 60L above), or a node added by TaxiGen (IDs for these can be viewed by specifying the -kml option, and opening the KML in Google Earth)
