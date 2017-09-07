@@ -41,7 +41,7 @@ As an example, included in the "examples" directory bundled with the tools is an
 
 to generate GM, Angles and KML files with "_Test" suffixes which should match those included in the bundle.
 
-#SnapTracks
+# SnapTracks
 Takes raw flight tracks and snaps them to the taxiways specified in a ground movement ("GM") files as output by TaxiGen.
 
 To execute:
@@ -98,7 +98,7 @@ SnapTracks writes out several files:
 
 **Prefix_Snapped.kml** : A KML file showing the taxiways, the raw flight tracks, the displaced tracks if applicable, and the snapped route for each aircraft that was successfully snapped
 
-#GM2KML
+# GM2KML
 Takes output from TaxiGen and SnapTracks, performs aggregation as necessary, and outputs visualisations in KML, suitable for viewing in Google Earth<sup>TM</sup>. Depending on the mode, movements specified in the supplied inputGMFile can be grouped into "time bins": this allows an aggregation of movements taking place at the same time of day over the whole period.
 
 To execute:
